@@ -1,7 +1,5 @@
-Welcome to the React-Pokedex wiki!
+# ToDo
 
-ToDo
-
-Main Page
+**Main Page**
 - create image component
 - create type component
