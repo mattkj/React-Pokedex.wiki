@@ -3,6 +3,7 @@
 **General**
 * manage data with Reflux
 * React Router
+* Add header with Pokemon font
 * switch to node-sass for styling (https://medium.com/@brianhan/watch-compile-your-sass-with-npm-9ba2b878415b#.699errh4t)
 * look into store.js (https://github.com/marcuswestin/store.js) for saving api data to localstorage
 
