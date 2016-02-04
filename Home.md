@@ -6,7 +6,8 @@
 * look into store.js (https://github.com/marcuswestin/store.js) for saving api data to localstorage
 
 **Main Page**
-* create type component
+* ~~create image component~~
+* ~~create type component~~
 * Search bar:    
 If the user enters a number or name you will find all similar matches and hide/remove the other Pokemon (how you implement this search is up to you - use this for reference: http://elijahmanor.com/reducing-filter-and-map-down-to-reduce/)
 * Sort drop down:    
