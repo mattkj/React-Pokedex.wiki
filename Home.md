@@ -2,12 +2,14 @@
 
 **General**
 * manage data with Reflux
+* React Router
 * switch to node-sass for styling (https://medium.com/@brianhan/watch-compile-your-sass-with-npm-9ba2b878415b#.699errh4t)
 * look into store.js (https://github.com/marcuswestin/store.js) for saving api data to localstorage
 
 **Main Page**
 * ~~create image component~~
 * ~~create type component~~
+* display image loading graphic
 * Search bar:    
 If the user enters a number or name you will find all similar matches and hide/remove the other Pokemon (how you implement this search is up to you - use this for reference: http://elijahmanor.com/reducing-filter-and-map-down-to-reduce/)
 * Sort drop down:    
