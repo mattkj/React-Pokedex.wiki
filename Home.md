@@ -2,6 +2,7 @@
 
 **General**
 * ~~manage data with Reflux~~ (**on hold**)
+* ~~move data fetching and state into parent component~~
 * React Router
 * ~~Add header with Pokemon font~~
 * switch to node-sass for styling (https://medium.com/@brianhan/watch-compile-your-sass-with-npm-9ba2b878415b#.699errh4t)
