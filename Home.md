@@ -16,7 +16,7 @@
 If the user enters a number or name you will find all similar matches and hide/remove the other Pokemon (how you implement this search is up to you - use this for reference: http://elijahmanor.com/reducing-filter-and-map-down-to-reduce/)
 * ~~Sort drop down:    
 Sorts from A-Z, Z-A, Lowest Number First, or Highest Number first~~
-* move filter and sort into own component
+* ~~move filter and sort into own component~~
 * Surprise Me button will load the DETAIL PAGE with a random Pokemon
 
 **Detail Page**
